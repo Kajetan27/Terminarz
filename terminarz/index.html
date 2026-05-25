@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terminarz - Spotkania i Zadania</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Terminarz</h1>
+            <div class="controls">
+                <button id="prevMonth">‹ Poprzedni</button>
+                <h2 id="monthTitle"></h2>
+                <button id="nextMonth">Następny ›</button>
+            </div>
+        </header>
+
+        <div class="calendar">
+            <div class="weekdays">
+                <div>Niedz</div><div>Pon</div><div>Wt</div><div>Śr</div>
+                <div>Czw</div><div>Pt</div><div>Sob</div>
+            </div>
+            <div id="daysGrid" class="days-grid"></div>
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle"></h3>
+                <button id="closeModal" class="close-btn">✕</button>
+            </div>
+            <div id="modalBody" class="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
